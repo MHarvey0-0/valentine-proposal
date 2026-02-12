@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine?</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to bottom, #ff69b4, #ffb6c1);
+            color: white;
+            text-align: center;
+            padding: 50px;
+            margin: 0;
+        }
+        h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+        p {
+            font-size: 1.5em;
+            margin-bottom: 40px;
+        }
+        button {
+            font-size: 1.2em;
+            padding: 15px 30px;
+            margin: 10px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        #yes {
+            background: #ff1493;
+        }
+        #yes:hover {
+            background: #ff69b4;
+        }
+        #no {
+            background: #dc143c;
+        }
+        #no:hover {
+            background: #b22222;
+        }
+        #rejection {
+            display: none;
+            font-size: 1.5em;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <h1>Will You Be My Valentine?</h1>
+    <p>Hey Aliea, my amazing girlfriend, you've made these past few months the best of my life. Will you make this Valentine's Day special by saying yes?</p>
+    <button id="yes">Yes! 💖</button>
+    <button id="no">No 😢</button>
+    <div id="rejection">Aw, that's okay! But I know you love me anyway. 😘</div>
+
+    <script>
+        document.getElementById('yes').addEventListener('click', function() {
+            window.location.href = 'letter.html'; // Redirect to the letter page
+        });
+        document.getElementById('no').addEventListener('click', function() {
+            document.getElementById('rejection').style.display = 'block';
+        });
+    </script>
+</body>
+</html>
